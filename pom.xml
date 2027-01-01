@@ -12,7 +12,7 @@
     </parent>
 
     <groupId>com.example</groupId>
-    <artifactId>spring-app</artifactId>
+    <artifactId>Gemini-API-connect</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>spring-app</name>
     <description>Basic Spring Boot project</description>
