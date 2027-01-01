@@ -1,0 +1,77 @@
+{
+  "info": {
+    "name": "Gemini Client Connect",
+    "description": "Postman collection for Spring Boot Gemini Client Connect endpoints.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Summary",
+      "item": [
+        {
+          "name": "Summarize Text",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/plain"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "Spring Boot makes it easy to create stand-alone, production-grade Spring based Applications that you can just run."
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/summary",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "summary"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Chat History",
+      "item": [
+        {
+          "name": "Pass Message (With History)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/plain"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "Hi, my name is Gaurav."
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/passMessage",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "passMessage"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
